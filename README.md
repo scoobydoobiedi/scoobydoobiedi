@@ -1,7 +1,7 @@
 <p align="center">
   <img
-    src="./four-pet-thug-life-coding-team.gif"
-    width="700"
-    alt="The furry coding department"
+    src="./Cozy%20Coding%20Pets%20Comic%281%29.gif"
+    width="500"
+    alt="My furry coding team"
   />
 </p>
